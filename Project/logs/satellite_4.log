@@ -1,0 +1,17 @@
+2025-11-30 11:07:58,240 - INFO - Camera is running
+2025-11-32025-11-30 11:07:58,515 - DEBUG - Satellite processing image2025-11-30 11:08:01,290 - INFO - Camera Adding image batch to queue
+2025-11-30 11:08:04,327 - INFO - Camera Adding image batch to queue
+2025-11-30 11:08:07,344 - INFO - Camera Adding image batch to queue
+2025-11-30 11:08:10,365 - INFO - Camera Adding image batch to queue
+2025-11-30 11:08:13,385 - INFO - Camera Adding image batch to queue
+2025-11-30 11:08:15,135 - INFO - Camera shut down
+ ground
+2025-11-30 11:08:07,542 - DEBUG - Satellite processing image from camera
+2025-11-30 11:08:07,549 - INFO - Sending feature data size 2048 bytes to ground
+2025-11-30 11:08:10,559 - DEBUG - Satellite processing image from camera
+2025-11-30 11:08:10,559 - INFO - Sending feature data size 2048 bytes to ground
+2025-11-30 11:08:13,568 - DEBUG - Satellite processing image from camera
+2025-11-30 11:08:13,571 - INFO - Sending feature data size 2048 bytes to ground
+2025-11-30 11:08:15,135 - WARNING - Caught keyboard interrupt
+2025-11-30 11:08:15,540 - INFO - Satellite shutdown
+2025-11-30 11:08:15,540 - INFO - Execution Complete

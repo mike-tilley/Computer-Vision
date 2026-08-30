@@ -1,0 +1,18 @@
+2025-11-30 10:53:08,188 - INFO - Using cpu device
+2025-11-30 10:53:08,197 - INFO - Loaded Model with weights from C:\Users\miket\PycharmProjects\ComputerVision\Project\model_weights_20.pth
+2025-11-30 10:53:08,197 - INFO - Server listening on 127.0.0.1:12345
+2025-11-30 10:53:08,197 - INFO - Ground Server Started and listening
+2025-11-30 10:53:14,884 - INFO - Ground Processing 10240 bytes
+2025-11-30 10:53:14,884 - INFO - Images reconstructed
+2025-11-30 10:53:17,893 - INFO - Ground Processing 10240 bytes
+2025-11-30 10:53:17,897 - INFO - Images reconstructed
+2025-11-30 10:53:20,898 - INFO - Ground Processing 10240 bytes
+2025-11-30 10:53:20,901 - INFO - Images reconstructed
+2025-11-30 10:53:24,406 - INFO - Ground Processing 10240 bytes
+2025-11-30 10:53:24,409 - INFO - Images reconstructed
+2025-11-30 10:53:27,421 - INFO - Ground Processing 10240 bytes
+2025-11-30 10:53:27,421 - INFO - Images reconstructed
+2025-11-30 10:53:32,441 - WARNING - Caught keyboard interrupt
+2025-11-30 10:53:32,441 - INFO - Ground Server Shutdown
+2025-11-30 10:53:32,441 - INFO - Generating reconstruction
+2025-11-30 10:53:32,738 - INFO - Execution Complete after reconstructing 128 images
